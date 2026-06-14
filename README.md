@@ -1,15 +1,15 @@
-# Contribution [#]: [Issue Title]
+# Contribution 1: Pulumi updates docker image with no changes even with Awsx.Ecr.Image.CacheFrom set
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** 1
+**Student:** Pramesh Shah  
+**Issue:** https://github.com/pulumi/pulumi-awsx/issues/1293 
+**Status:** Phase I Complete
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+I selected this issue because Pulumi is a leading infrastructure-as-code platform, and resolving a core Docker caching bug within their TypeScript SDK has a direct, measurable impact on CI/CD efficiency. Working on robust deployment pipelines strengthens the infrastructure foundations necessary for scaling backend architecture, which directly supports my goals in building, deploying, and optimizing robust systems.
 
 ---
 
